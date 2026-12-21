@@ -20,8 +20,5 @@ public interface FileStorage {
 
 	URI createSignedUrl(StoredFile file, Duration validFor);
 
-	// Devuelve la URL estable de un fichero cuyo bucket permite lectura pública.
-	URI getPublicUrl(StoredFile file);
-
 	StoredFile rename(StoredFile file, String newPath);
 }
